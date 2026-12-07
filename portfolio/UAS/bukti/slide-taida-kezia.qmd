@@ -1,0 +1,132 @@
+---
+pagetitle: "Jurnal Bodong dan Kejar Target Publikasi, Kezia Josephine Manik"
+lang: id
+format:
+  revealjs:
+    slide-number: true
+    embed-resources: true
+    transition: fade
+    theme: simple
+    width: 1280
+    height: 720
+    mermaid-format: png
+    mermaid:
+      theme: neutral
+---
+
+## Jurnal Bodong dan Kejar Target Publikasi {.smaller}
+
+[Kezia Josephine Manik (18225001) · II2100 KIPP 2026 · Slide TAIDA UAS]{style="font-size:0.6em;color:#555"}
+
+- Oktober 2026, target publikasi tercapai, Indonesia peringkat dua jurnal bodong
+- Mahasiswa kini bisa lulus lewat jalur publikasi
+- Target, bedakan jurnal sah, predator, dan terbajak
+- Target, cek satu jurnal 15 menit sebelum submit
+
+```{mermaid}
+%%| fig-width: 12
+flowchart LR
+  A["Sekarang:<br>kejar jumlah publikasi"] --> B["Kesenjangan:<br>tidak ada kebiasaan cek"]
+  B --> C["Target:<br>cek 15 menit sebelum submit"]
+  C --> D["Karya terbit<br>di tempat yang benar"]
+```
+
+::: {.notes}
+Tanggal 22 Oktober 2026, Wakil Menteri Pendidikan Tinggi, Sains, dan Teknologi, Stella Christie, berbicara di Universitas Indonesia tentang target publikasi dosen. Target jumlahnya tercapai, katanya, tetapi hasilnya Indonesia menjadi negara nomor dua di dunia untuk publikasi di jurnal bodong. Ia juga menekankan bahwa akar masalahnya ada pada aturan, bukan pada dosen. Kenapa ini urusan kita sebagai mahasiswa? Sejak Permendikbudristek 53 Tahun 2023, tugas akhir sarjana tidak harus skripsi, dan sebagian kampus mendorong publikasi sebagai salah satu jalurnya. Artinya, cepat atau lambat kita juga akan memilih jurnal. Target presentasi ini sederhana dan terukur. Setelah lima menit ini, saya ingin teman-teman bisa membedakan jurnal sah, jurnal berpotensi predator, dan jurnal terbajak, lalu memeriksa satu jurnal dalam sekitar lima belas menit sebelum menekan tombol submit atau membayar biaya apa pun.
+:::
+
+## Terindeks Scopus saja tidak cukup
+
+:::: {.columns}
+::: {.column width="50%"}
+- 2015–2017, sekitar satu dari enam artikel Indonesia berisiko
+- 2025, 13 institusi Indonesia masuk indeks risiko
+- Lebih dari 400 jurnal terbajak terkonfirmasi
+- Status indeks bisa dicabut kemudian
+:::
+::: {.column width="50%"}
+```{mermaid}
+%%| fig-width: 6
+flowchart TD
+  E["Email: terbit<br>dalam seminggu"] --> X["Kejar target:<br>langsung bayar"]
+  E --> Y["Cek dulu<br>15 menit"]
+  X --> X1["Terbit tanpa<br>telaah sejawat"]
+  Y --> Y1["Kirim ke<br>jurnal sah"]
+```
+:::
+::::
+
+::: {.notes}
+Masalahnya punya tiga lapis. Pertama, skalanya besar. Macháček dan Srholec mencocokkan daftar jurnal predator dengan Scopus untuk 2015 sampai 2017, dan Indonesia bersama Kazakhstan menjadi yang paling terdampak, kira-kira satu dari enam artikel. Kedua, jejaknya terlihat di kampus. Indeks risiko integritas riset dari Meho pada 2025 menempatkan 13 institusi Indonesia di kategori risiko, termasuk ITB di daftar pantauan. Indeks ini memang dikritik terlalu menyederhanakan, jadi saya membacanya sebagai sinyal, bukan vonis. Ketiga, modusnya makin rapi. Jurnal terbajak meniru judul dan ISSN jurnal asli, dan daftar Retraction Watch sudah lebih dari 400 entri. Itu sebabnya kalimat "pokoknya terindeks Scopus" tidak cukup. Diagram ini menunjukkan dua jalur dari satu email undangan yang sama. Bedanya hanya satu, berhenti dan memeriksa dulu atau tidak.
+:::
+
+## *Cek 15 Menit Sebelum Submit*
+
+:::: {.columns}
+::: {.column width="50%"}
+- Masuk lewat Scopus Sources, SINTA, atau DOAJ
+- Cocokkan ISSN dan cek daftar jurnal terbajak
+- Jawab daftar Think. Check. Submit.
+- Tanya pembimbing atau pustakawan sebelum membayar
+:::
+::: {.column width="50%"}
+```{mermaid}
+%%| fig-width: 5
+flowchart TD
+  D["Basis data resmi"] --> C["ISSN dan daftar<br>jurnal terbajak"]
+  C --> T["Think. Check. Submit."]
+  T --> M["Pembimbing atau<br>pustakawan"]
+  A["AI opsional:<br>rangkum kebijakan"] -.-> T
+```
+:::
+::::
+
+::: {.notes}
+Respons yang saya tawarkan bukan alat baru, melainkan urutan lima langkah dari alat publik yang gratis. Pertama, masuk lewat pintu resmi. Cari jurnalnya di Scopus Sources, SINTA, atau DOAJ, lalu buka situsnya dari tautan di sana, bukan dari link di email. Kedua, cocokkan ISSN di ISSN Portal dan cek judulnya di Hijacked Journal Checker. Ketiga, jawab daftar Think. Check. Submit. tentang penerbit, editor, proses telaah, dan biaya. Keempat, pastikan jurnal masih aktif diindeks. Kelima, minta pendapat pembimbing atau pustakawan. Dalam semangat Triune Intelligence, empat langkah awal adalah kerja individu dan langkah kelima adalah kerja kolektif. AI boleh membantu merangkum halaman kebijakan jurnal yang panjang, tetapi tidak boleh memutuskan, karena AI tidak selalu tahu status indeks terbaru dan bisa salah menilai situs mana yang asli.
+:::
+
+## Bukti dan batasannya
+
+:::: {.columns}
+::: {.column width="50%"}
+- Think. Check. Submit. sejak 2014, lebih dari 40 bahasa
+- Daftar jurnal terbajak bertambah 70–80 per tahun
+- Belum diuji pada pengguna, 15 menit masih perkiraan
+- Menurunkan risiko, bukan memberi jaminan
+:::
+::: {.column width="50%"}
+```{mermaid}
+%%| fig-width: 5
+flowchart LR
+  B["Dasar"] --> B1["Think. Check. Submit.<br>didukung COPE"]
+  B --> B2["Hijacked Journal<br>Checker 400+ entri"]
+  L["Batasan"] --> L1["Belum ada<br>uji pengguna"]
+  L --> L2["Hanya kasus<br>terkonfirmasi"]
+```
+:::
+::::
+
+::: {.notes}
+Kenapa protokol ini layak dicoba? Karena setiap langkahnya bersandar pada alat yang sudah dipakai luas. Think. Check. Submit. didirikan tahun 2014 oleh sejumlah organisasi penerbitan, termasuk COPE, dan sudah diterjemahkan ke lebih dari empat puluh bahasa. Hijacked Journal Checker dari Retraction Watch sudah memuat lebih dari 400 jurnal terbajak, dan menurut penyusunnya bertambah sekitar tujuh puluh sampai delapan puluh setiap tahun. Namun saya perlu jujur soal batasannya. Protokol ini belum saya uji pada pengguna, jadi angka lima belas menit masih perkiraan. Daftar jurnal terbajak hanya memuat kasus yang sudah terkonfirmasi, sehingga tidak masuk daftar bukan berarti aman. Jurnal baru yang sah pun kadang tampak meragukan. Jadi protokol ini menurunkan risiko, bukan memberi jaminan, dan karena itu langkah terakhirnya selalu bertanya kepada orang yang lebih paham.
+:::
+
+## Mulai dalam 15 menit
+
+- Ambil satu jurnal tujuan atau dari email undangan
+- Ikuti empat langkah cek, lalu simpulkan
+- Kirim hasil ke pembimbing, laporkan situs terbajak
+- Bagikan temuan di kanal kelas
+
+```{mermaid}
+%%| fig-width: 12
+flowchart LR
+  A["Pilih jurnal"] --> B["Pintu resmi<br>5 menit"]
+  B --> C["ISSN dan checker<br>3 menit"]
+  C --> D["Think. Check. Submit.<br>5 menit"]
+  D --> E["Simpulkan dan kirim<br>2 menit"]
+  E --> F["Umpan balik<br>untuk kelas"]
+```
+
+::: {.notes}
+Sekarang ajakannya. Hari ini, ambil satu jurnal, entah jurnal yang ingin kalian tuju nanti atau jurnal dari email undangan yang pernah masuk ke inbox. Lima menit pertama, cari jurnal itu di Scopus Sources atau SINTA dan di DOAJ, lalu buka situsnya dari sana. Tiga menit berikutnya, cocokkan ISSN di ISSN Portal dan periksa Hijacked Journal Checker. Lima menit lagi untuk mengisi daftar Think. Check. Submit. Dua menit terakhir, simpulkan dalam satu kata, aman, ragu, atau hindari, lalu kirim hasilnya ke pembimbing atau pustakawan. Kalau menemukan situs terbajak, laporkan ke Retraction Watch supaya orang lain tidak ikut tertipu. Saya juga ingin tahu apakah lima belas menit itu realistis, jadi tolong bagikan hasil dan waktu yang kalian butuhkan di kanal kelas. Masukan itu yang akan menjadi uji pengguna pertama protokol ini. Terima kasih.
+:::
