@@ -20,6 +20,7 @@ project:
     - "lk/UAS/*.qmd"
     - "slides/*.qmd"
     - "slides-pdf/*.qmd"
+    - "!portfolio/UAS/bukti/"
 
 website:
   title: "Portfolio KIPP-2"
