@@ -4,10 +4,22 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Karya showcase individual** berupa paper TAIDA dua halaman dan slide presentasi lima menit tentang problem akademik nyata, yaitu jurnal bodong dan kejar target publikasi. Sumber `.qmd` keduanya tersimpan di [folder bukti](https://github.com/kazei0/kipp-students/tree/main/portfolio/UAS/bukti).
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:**
+## Paper TAIDA
 
-- [Paper TAIDA (2 halaman, .qmd)](https://github.com/kazei0/kipp-students/blob/main/portfolio/UAS/bukti/paper-taida-kezia.qmd)
-- [Slide TAIDA (5 slide, .qmd)](https://github.com/kazei0/kipp-students/blob/main/portfolio/UAS/bukti/slide-taida-kezia.qmd)
+### Jurnal Bodong dan Kejar Target Publikasi
+
+*Problem nyata publikasi ilmiah di Indonesia dan protokol Cek 15 Menit Sebelum Submit. Kezia Josephine Manik (18225001), II2100 KIPP 2026.*
+
+{{< include bukti/paper-taida-kezia-isi.md >}}
+
+## Slide TAIDA lima menit
+
+Gunakan tombol panah untuk berpindah slide. Tekan F untuk layar penuh, atau [buka di tab baru](bukti/slide-taida-kezia.html).
+
+<iframe src="bukti/slide-taida-kezia.html" width="100%" height="560" style="border:1px solid #ccc;border-radius:6px" allowfullscreen></iframe>
+
+## Catatan showcase
 
 Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
